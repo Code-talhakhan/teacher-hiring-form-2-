@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Teacher Hiring</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+    <h2>Teacher Hiring 🎓</h2>
+
+    <input type="text" id="username" placeholder="Teacher Name">
+    <input type="number" id="age" placeholder="Age">
+    <input type="number" id="experience" placeholder="Experience (Years)">
+    <input type="number" placeholder="Last Academic %">
+
+    <div class="requirements">
+        <h4>Requirements</h4>
+        <ul>
+            <li>Age must be 24+</li>
+            <li>Experience 3+ years</li>
+            <li>Good communication</li>
+        </ul>
+    </div>
+
+    <button onclick="checkEligibility()">Check Eligibility</button>
+
+    <p id="result"></p>
+</div>
+
+<script src="main.mjs"></script>
+</body>
+</html>
+
